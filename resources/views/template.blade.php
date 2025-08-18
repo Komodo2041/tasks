@@ -5,6 +5,7 @@
         <link rel="stylesheet" href="{{URL::asset('css/font-awesome.min.css')}}" />
         <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
         <link rel="stylesheet" href="{{URL::asset('css/style.css')}}" />
+        @livewireStyles
     </head>
     <body>
         <div class="container" style="margin-top:20px;">
@@ -16,5 +17,6 @@
     integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
     crossorigin="anonymous"></script>
     <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.js"></script>
-   <script src="{{URL::asset('script/script.js')}}" >  </script>
+    <script src="{{URL::asset('script/script.js')}}" >  </script>
+    @livewireScripts
 </html>    
