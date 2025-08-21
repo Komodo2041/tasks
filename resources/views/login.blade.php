@@ -37,7 +37,10 @@
             <div class="form-group">
                 <label>Repeat Password</label>
                 <input type="password" name="password2" class="form-control" value="{{$fields['password2']}}">
-            </div>          
+            </div> 
+            <div class="form-group">
+                <a href="{{url('/')}}" class= "btn btn-warning" >Zaloguj się</a> 
+           </div>         
         @else 
            <div class="form-group">
                 Nie masz konta, zarejestruj się <a href="{{url('/register')}}" class= "btn btn-warning" >Zarejestruj się</a> 
